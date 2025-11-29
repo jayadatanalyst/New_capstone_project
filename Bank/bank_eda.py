@@ -1,0 +1,1 @@
+# This script for automation of my eda project
